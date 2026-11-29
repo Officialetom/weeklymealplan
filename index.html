@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>My Daily Fuel Plan</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <p id="date"></p>
+    <h1>My Daily Fuel Plan</h1>
+    <p>Eat well. Train. Be at work by 9.</p>
+  </header>
+  <main>
+    <nav id="days" aria-label="Choose a day"></nav>
+
+    <section class="must">
+      <h2>Must eat every day</h2>
+      <ul>
+        <li><b>Beans</b> 100 g (dry weight)</li>
+        <li><b>Soybeans</b> 100 g (dry weight), always fully cooked</li>
+        <li><b>Green leaves</b> (ugu, ewedu or spinach), a good handful</li>
+        <li><b>Groundnuts</b>, a small handful</li>
+        <li><b>Water</b>, about 2–3 litres, more if it is hot</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2><span id="dayName"></span>: tick as you go</h2>
+      <progress id="bar" value="0" max="1"></progress>
+      <p id="count" class="muted"></p>
+      <ol id="schedule"></ol>
+    </section>
+
+    <section>
+      <h2>Morning workout: <span id="workoutName"></span></h2>
+      <ul id="workout"></ul>
+      <p class="muted">Warm up for 5 minutes. Rest 60–90 seconds between sets. When a move gets easy, add reps or go slower. Stop if you feel pain, dizziness or chest discomfort.</p>
+    </section>
+
+    <section>
+      <h2>Weekly shopping (₦5,000 limit)</h2>
+      <p class="muted">Prices are estimates. Type what you actually paid.</p>
+      <table>
+        <thead><tr><th>Item</th><th>Amount</th><th>₦</th></tr></thead>
+        <tbody id="shop"></tbody>
+      </table>
+      <p id="total" role="status"></p>
+      <button id="reset" type="button">Reset prices</button>
+    </section>
+
+    <section class="note">
+      <h2>Honest note on muscle</h2>
+      <p>This ₦5,000 basket gives roughly <b>1,700 calories and 70 g protein a day</b>. That is a solid base, but likely too little to gain much weight or muscle.</p>
+      <p>If you ever have about <b>₦3,300 extra</b> (or food from home or work), add 1 kg garri, 300 g groundnuts and 8 eggs a week. That takes you to roughly 2,500 calories and 90 g protein a day.</p>
+    </section>
+
+    <section>
+      <h2>Kitchen tips</h2>
+      <ul>
+        <li>Soak beans and soybeans overnight. Throw away the water, then boil until soft. Soybeans take longer, and must never be eaten raw or half-cooked.</li>
+        <li>With a fridge, batch-cook for up to 3 days. Without one, cook fresh daily.</li>
+        <li>Pack lunch and snack before you leave.</li>
+        <li>Sleep 7–9 hours. Muscle is built while you rest.</li>
+      </ul>
+    </section>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
